@@ -431,6 +431,16 @@ html[data-language="ko"] .hero .eyebrow-line {
   gap: 3px;
 }
 
+.hero-topic-list {
+  margin: 0;
+  padding-left: 1.1em;
+  list-style: disc;
+}
+
+.hero-topic-list li::marker {
+  font-size: 0.75em;
+}
+
 .eyebrow-copy strong {
   font-size: 18px;
   line-height: 1.45;
@@ -474,7 +484,11 @@ html[data-language="ko"] .eyebrow-copy small {
 
 @media (min-width: 921px) {
   html[data-language="ko"] .hero h1.hero-title-detail {
-    font-size: clamp(2rem, calc(1.5vw + 16px), 2.75rem);
+    font-size: clamp(1.625rem, calc(2.5vw + 4px), 2.5rem);
+  }
+
+  html[data-language="ko"] .hero-title-line {
+    white-space: nowrap;
   }
 }
 

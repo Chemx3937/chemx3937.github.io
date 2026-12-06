@@ -32,8 +32,7 @@
     'common.demo': '데모',
     'common.watchDemo': '데모 보기',
 
-    'hero.eyebrow': 'Contact-Aware Vision-Force<br>Multimodal Imitation Learning',
-    'hero.methods': 'Force Feedback Leader Arm Teleoperation<br>Impedance Control',
+    'hero.topics': '<ul class="eyebrow-copy hero-topic-list"><li><strong>Contact-Aware Vision-Force<br>Multimodal Imitation Learning</strong></li><li><small>Force Feedback Leader Arm Teleoperation</small></li><li><small>Impedance Control</small></li></ul>',
     'hero.title': '<em class="hero-title-line">Contact-Aware Multimodal</em><span class="hero-title-line"><em>Imitation Learning</em> with</span><span class="hero-title-line">Force-Feedback Teleoperation</span>',
     'hero.lede': '물리적 상호작용이 반영된 데이터로 학습한<br>접촉 인지 비전·힘 멀티모달 학습 기반 제어',
     'hero.projects': '프로젝트',
@@ -179,8 +178,7 @@
   // The Korean view localizes only the phrases explicitly selected for each page.
   // All other content deliberately falls back to the original English source.
   const activeKoreanTranslationKeys = new Set([
-    'hero.eyebrow',
-    'hero.methods',
+    'hero.topics',
     'hero.title',
     'hero.lede',
     'hero.focusTitle',
