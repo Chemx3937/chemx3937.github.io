@@ -61,7 +61,7 @@
     'about.focusControl': '<li>Impedance Control</li><li>Visual Servoing</li><li>Gravity Compensation</li>',
 
     'projects.kicker': '<span>02</span> 프로젝트',
-    'projects.title': '<span class="project-title-line">물리적 상호작용을 데이터로,</span><em class="project-title-line">데이터를 로봇의 정교한 동작으로.</em>',
+    'projects.title': '<span class="project-title-line">물리적 상호작용을 데이터로,</span><em class="project-title-line">데이터를 학습해 로봇의 정교한 동작으로.</em>',
     'projects.leaderAlt': 'Dual-arm leader teleoperation 장치를 표현한 이미지',
     'projects.featuredLabel': '주요 프로젝트 · Teleoperation',
     'projects.researchProject': '연구 프로젝트',
