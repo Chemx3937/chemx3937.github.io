@@ -20,7 +20,7 @@
     'brand.role': '로보틱스 엔지니어',
 
     'nav.about': '소개',
-    'nav.projects': '프로젝트',
+    'nav.projects': 'Project',
     'nav.experience': '경력',
     'nav.recognition': '특허·수상',
     'nav.skills': '기술',
@@ -61,7 +61,7 @@
     'about.focusControl': '<li>Impedance Control</li><li>Visual Servoing</li><li>Gravity Compensation</li>',
 
     'projects.kicker': '<span>02</span> 프로젝트',
-    'projects.title': '연구를 <em>실제 하드웨어로 구현한</em> 로봇 시스템.',
+    'projects.title': '<span class="project-title-line">물리적 상호작용을 데이터로,</span><em class="project-title-line">데이터를 로봇의 정교한 동작으로.</em>',
     'projects.leaderAlt': 'Dual-arm leader teleoperation 장치를 표현한 이미지',
     'projects.featuredLabel': '주요 프로젝트 · Teleoperation',
     'projects.researchProject': '연구 프로젝트',
@@ -180,6 +180,7 @@
   // The Korean view localizes only the phrases explicitly selected for each page.
   // All other content deliberately falls back to the original English source.
   const activeKoreanTranslationKeys = new Set([
+    'nav.projects',
     'hero.topics',
     'hero.title',
     'hero.lede',
@@ -198,7 +199,8 @@
     'about.focusLearningTitle',
     'about.focusLearning',
     'about.focusTeleoperation',
-    'about.focusControl'
+    'about.focusControl',
+    'projects.title'
   ]);
 
   const hasKoreanTranslation = (key) => (

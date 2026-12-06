@@ -1013,6 +1013,25 @@ html[data-language="ko"] #about .focus-item-robot-control .focus-bullets li + li
 }
 
 /* Projects */
+html[data-language="ko"] #projects .section-heading {
+  max-width: none;
+}
+
+html[data-language="ko"] #projects .heading-row {
+  grid-template-columns: 1fr;
+}
+
+html[data-language="ko"] #projects h2 {
+  font-size: clamp(2rem, 4.6vw, 4rem);
+  letter-spacing: -0.045em;
+  line-height: 1.25;
+  word-break: keep-all;
+}
+
+html[data-language="ko"] #projects .project-title-line {
+  display: block;
+}
+
 .project-featured {
   margin-bottom: 26px;
   display: grid;
