@@ -50,10 +50,10 @@
     'hero.proofGpa': '<strong>M.S. GPA</strong><br>4.0 / 4.5 · SKKU',
 
     'about.kicker': '<span>01</span> 프로필',
-    'about.title': '<span class="about-title-line"><em>물리적 상호작용</em>을 느껴 동작과 힘을 조절한 데이터를 수집하고</span><br><span class="about-title-line">접촉을 인지한 비전 · 힘 멀티모달 학습 기반 매니퓰레이션을 연구합니다.</span>',
+    'about.title': '<span class="about-title-line"><em>물리적 상호작용</em>을 느껴 동작과 힘을 조절한 데이터를 수집하고</span><br><span class="about-title-line"><em>접촉을 인지한 비전 · 힘 멀티모달 학습</em> 기반 매니퓰레이션을 연구합니다.</span>',
     'about.lead': '로봇이 사람처럼 정교하게 움직이도록<br>물리적 상호작용이 반영된 고품질 데이터를 수집하고<br>접촉을 인지해 적절한 힘과 동작을 생성하는 학습 기반 제어를 연구합니다.',
     'about.teleopBody': '고품질 demonstration data 수집을 위해 설계된<br>force-feedback leader-arm teleoperation system과<br>별도의 VR-tracker teleoperation system을 구축했습니다.',
-    'about.learningBody': '여러 policy를 평가하고 내부 architecture를 개선해<br>learning performance를 높이며, vision–proprioception<br>policy architecture에 force를 추가 modality로 확장해<br>dual arm - hand robot을 이용한 학습기반 제어를 연구합니다.',
+    'about.learningBody': '여러 policy를 적용하고 architecture를 확장해 보았으며, 비전·로봇 상태 기반의 policy에 force와 접촉 상태를 인지하는 정책으로 확장해 성공률을 높이고 힘과 접촉의 효과를 분석했습니다.',
     'about.rosBody': 'Doosan Robotics의 Robot Control Team 인턴십 동안<br>ROS 2 visual-servoing package를 개발했습니다.',
     'about.focusLearningTitle': 'Robot Learning',
     'about.focusLearning': '<li><strong>Multimodal imitation learning (Vision - Force)</strong><ul class="focus-policy-group"><li>Applied policies:<ul><li>Diffusion Policy</li><li>ACT</li><li>DiT Policy</li><li>ACP</li></ul></li></ul></li><li><strong>Reinforcement Learning</strong><ul class="focus-policy-group"><li>Applied policies:<ul><li>PPO</li><li>TD3</li></ul></li></ul></li>',
