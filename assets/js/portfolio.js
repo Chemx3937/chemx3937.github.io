@@ -34,8 +34,8 @@
 
     'hero.eyebrow': 'Contact-Aware Vision-Force<br>Multimodal Imitation Learning',
     'hero.methods': 'Force Feedback Leader Arm Teleoperation<br>Impedance Control',
-    'hero.title': '<span class="hero-title-line">Contact-Aware Multimodal</span><span class="hero-title-line">Imitation Learning with</span><em class="hero-title-line">Force-Feedback Teleoperation</em>',
-    'hero.lede': '물리적 상호작용이 반영된 데이터로 학습한<br>접촉 인지 비전, 힘 멀티모달 학습 기반 제어',
+    'hero.title': '<em class="hero-title-line">Contact-Aware Multimodal</em><span class="hero-title-line"><em>Imitation Learning</em> with</span><span class="hero-title-line">Force-Feedback Teleoperation</span>',
+    'hero.lede': '물리적 상호작용이 반영된 데이터로 학습한<br>접촉 인지 비전·힘 멀티모달 학습 기반 제어',
     'hero.projects': '프로젝트',
     'hero.resume': '이력서',
     'hero.portraitAlt': 'Chemin Ahn의 프로필 사진',

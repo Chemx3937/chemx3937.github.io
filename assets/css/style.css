@@ -415,6 +415,10 @@ html[data-language="ko"] .brand-copy small {
   background: currentColor;
 }
 
+html[data-language="ko"] .hero .eyebrow-line {
+  display: none;
+}
+
 .hero .eyebrow {
   font-size: 18px;
   font-weight: 750;
