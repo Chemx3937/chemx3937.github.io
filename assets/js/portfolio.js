@@ -32,8 +32,10 @@
     'common.demo': '데모',
     'common.watchDemo': '데모 보기',
 
-    'hero.title': '<span class="hero-title-line">From force-aware data</span><span class="hero-title-line">to learning-based</span><em class="hero-title-line">dexterous bimanual control.</em>',
-    'hero.lede': '힘&비전 멀티모달 고품질 데이터 취득 및 이를 이용한<br>학습 기반 양팔-핸드 제어를 연구합니다.',
+    'hero.eyebrow': 'Contact-Aware Vision-Force<br>Multimodal Imitation Learning',
+    'hero.methods': 'Force Feedback Leader Arm Teleoperation<br>Impedance Control',
+    'hero.title': '<span class="hero-title-line">Contact-Aware Multimodal</span><span class="hero-title-line">Imitation Learning with</span><em class="hero-title-line">Force-Feedback Teleoperation</em>',
+    'hero.lede': '물리적 상호작용이 반영된 데이터로 학습한<br>접촉 인지 비전, 힘 멀티모달 학습 기반 제어',
     'hero.projects': '프로젝트',
     'hero.resume': '이력서',
     'hero.portraitAlt': 'Chemin Ahn의 프로필 사진',
@@ -41,6 +43,7 @@
     'hero.highlight': '2026 주요 성과',
     'hero.prize': '1위',
     'hero.focusLabel': '현재 연구 분야',
+    'hero.focusTitle': 'Contact-Aware Multimodal Imitation Learning',
     'hero.proofPatent': '<strong>특허 출원</strong><br>Force-feedback leader arm',
     'hero.proofAward': '<strong>로봇 학회 수상</strong><br>1st Prize · KRoC 2026 RED Show',
     'hero.proofInternship': '<strong>인턴</strong><br>Doosan Robotics · Jul - Oct 2024',
@@ -176,7 +179,11 @@
   // The Korean view localizes only the phrases explicitly selected for each page.
   // All other content deliberately falls back to the original English source.
   const activeKoreanTranslationKeys = new Set([
+    'hero.eyebrow',
+    'hero.methods',
+    'hero.title',
     'hero.lede',
+    'hero.focusTitle',
     'hero.projects',
     'hero.resume',
     'hero.proofPatent',

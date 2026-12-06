@@ -180,6 +180,19 @@ ul {
   opacity: 0.62;
 }
 
+.brand-copy .brand-role-physical,
+html[data-language="ko"] .brand-mark {
+  display: none;
+}
+
+html[data-language="ko"] .brand-copy {
+  display: grid;
+}
+
+html[data-language="ko"] .brand-copy small {
+  display: block;
+}
+
 .site-nav {
   order: 2;
   margin-left: 0;
@@ -448,6 +461,17 @@ ul {
 .hero-title-line {
   display: block;
   white-space: nowrap;
+}
+
+html[data-language="ko"] .hero-title-line,
+html[data-language="ko"] .eyebrow-copy small {
+  white-space: normal;
+}
+
+@media (min-width: 921px) {
+  html[data-language="ko"] .hero h1.hero-title-detail {
+    font-size: clamp(2rem, calc(1.5vw + 16px), 2.75rem);
+  }
 }
 
 .hero h1 em,
@@ -1956,6 +1980,39 @@ html[data-language="ko"] #about .about-copy > p:not(.lead-paragraph) {
 }
 
 /* Responsive */
+/* Keep the Korean intro and career highlights together on desktop screens. */
+@media screen and (min-width: 921px) and (max-height: 1000px) {
+  html[data-language="ko"] .hero {
+    padding-top: calc(var(--header-height) + clamp(24px, calc(20svh - 140px), 60px));
+  }
+
+  html[data-language="ko"] .hero-visual {
+    min-height: 0;
+  }
+
+  html[data-language="ko"] .portrait-shell {
+    width: min(365px, 78%, max(250px, calc(100svh - 540px)));
+  }
+
+  html[data-language="ko"] .hero h1,
+  html[data-language="ko"] .hero-lede {
+    margin-bottom: 24px;
+  }
+
+  html[data-language="ko"] .hero-links {
+    margin-top: 24px;
+  }
+
+  html[data-language="ko"] .proof-grid {
+    margin-top: clamp(24px, calc(10svh - 54px), 48px);
+  }
+
+  html[data-language="ko"] .proof-item {
+    min-height: 104px;
+    padding-block: 20px;
+  }
+}
+
 @media (max-width: 1100px) {
   .hero-layout {
     grid-template-columns: minmax(0, 1.12fr) minmax(340px, 0.88fr);
@@ -2438,6 +2495,11 @@ html[data-language="ko"] #about .about-copy > p:not(.lead-paragraph) {
 @media (max-width: 420px) {
   .brand-copy {
     display: none;
+  }
+
+  html[data-language="ko"] .brand-copy small {
+    font-size: 8px;
+    letter-spacing: 0.06em;
   }
 
   .language-switcher button {
